@@ -1,0 +1,4 @@
+- insert:
+    - id: theme-switcher
+      name: '@local/theme-switcher'
+      config: {}

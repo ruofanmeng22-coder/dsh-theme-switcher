@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Theme switcher",
+    "description": "Registers ocean, sakura, and forest accent themes (each in light and dark) and adds a Theme gallery page to Settings for switching between them with one click, plus an uploadable custom background image.",
+    "detail": "docs/DETAIL.md"
+  }
+}
