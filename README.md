@@ -19,7 +19,7 @@
 
 1. 克隆本仓库到任意目录：
    ```bash
-   git clone https://github.com/ruofanmeng22-coder/theme-switcher.git
+   git clone https://github.com/ruofanmeng22-coder/dsh-theme-switcher.git
    ```
 2. 打开 DeepSeek Harness 的 **Plugins（插件）** 页面，点击 **Add plugin（添加插件）**，选择克隆出来的 `theme-switcher` 目录即可。
 
